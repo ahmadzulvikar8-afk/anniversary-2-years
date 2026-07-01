@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0e0a07" />
+<title>Two Years — Our Second Chapter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<audio id="bgm" preload="none" loop src="assets/music/anniversary-romantic-cinematic-v3.mp3"></audio>
+<div class="grain"></div><canvas id="stars"></canvas>
+<div id="intro" class="intro">
+  <div class="intro-inner">
+    <p class="kicker">for the one I never want to hurt</p>
+    <h1>Our Second Chapter</h1>
+    <p class="intro-line">Dua tahun bukan hanya tentang waktu yang lewat. Ini tentang kita yang memilih tetap tinggal, belajar, dan bangkit bersama.</p>
+    <button id="openStory" class="primary">Open Our Story</button>
+    <small>Ketuk tombol untuk mulai. Musik instrumental cinematic akan mengiringi cerita ini.</small>
+  </div>
+</div>
+<header class="hero section">
+  <nav><span>Two Years</span><button id="musicBtn">Play Music</button></nav>
+  <div class="hero-copy reveal">
+    <p class="eyebrow">Happy 2nd Anniversary</p>
+    <h1>Thank you for choosing us, even on days when choosing us was not easy.</h1>
+    <p>Aku bersyukur untuk semua tawa, diam, perdebatan, peluk, dan keberanian kita untuk kembali saling menggenggam.</p>
+  </div>
+</header>
+<main>
+<section class="section letter reveal">
+ <div class="narrow">
+  <p class="eyebrow">a short note</p>
+  <h2>Aku bahagia karena kamu ada di cerita ini.</h2>
+  <p>Aku tidak ingin hubungan ini hanya terlihat indah dari luar. Aku ingin kita menjadi tempat yang aman untuk tumbuh, tempat yang membuat percaya diri, dan tempat pulang tanpa rasa takut menjadi diri sendiri.</p>
+  <p>Terima kasih karena bertahan dalam proses yang tidak selalu mudah. Terima kasih karena masih mau bangkit bersama, bahkan ketika kita sempat lelah.</p>
+ </div>
+</section>
+<section class="section cinematic reveal">
+  <div class="ordinary-wrap">
+   <div class="ordinary-copy"><p class="eyebrow">ordinary days</p><h2>Some of my favorite memories were never planned.</h2><p>Momen yang sederhana justru sering jadi yang paling jujur. Di sanalah aku melihat kita apa adanya.</p></div>
+   <div class="quote-stack" aria-label="Tiga catatan kecil tentang hubungan ini">
+    <article><span>01</span><p>We did not need perfect days to feel grateful.</p></article>
+    <article><span>02</span><p>We only needed the courage to keep choosing each other.</p></article>
+    <article><span>03</span><p>And somehow, the simple things became the ones I remember most.</p></article>
+   </div>
+  </div>
+</section>
+<section class="section timeline reveal">
+ <p class="eyebrow center">tap each chapter</p><h2 class="center">A timeline of us</h2>
+ <div class="timegrid">
+  <button data-note="Dari momen kecil, kita mulai punya alasan untuk saling menunggu.">Awal</button>
+  <button data-note="Kita belajar bahwa cinta bukan cuma rasa nyaman, tapi juga keberanian untuk memperbaiki diri.">Belajar</button>
+  <button data-note="Kita mulai mengenal dunia satu sama lain: keluarga, teman, rutinitas, dan mimpi masing-masing.">Bertumbuh</button>
+  <button data-note="Dua tahun ini membuat aku semakin yakin: aku ingin kita jadi rumah yang saling menguatkan.">Hari Ini</button>
+ </div><div id="timeNote" class="note-card">Ketuk salah satu chapter.</div>
+</section>
+<section class="section family reveal">
+ <div class="split reverse">
+  <div class="family-card"><figure><img src="assets/img/p08.jpg"><figcaption>the table that felt warmer</figcaption></figure><figure><img src="assets/img/p09.jpg"><figcaption>the people around us</figcaption></figure></div>
+  <div><p class="eyebrow">thank you</p><h2>Loving you also taught me to value the people around you.</h2><p>Ada rasa syukur yang tidak selalu bisa dijelaskan: bisa duduk di meja yang sama, bertukar cerita, dan merasa bahwa hubungan ini tidak hanya tentang dua orang, tetapi tentang kehidupan yang pelan-pelan kita bangun.</p></div>
+ </div>
+</section>
+<section class="section reveal">
+  <p class="eyebrow center">gallery</p><h2 class="center">Fragments I want to keep</h2>
+  <div id="gallery" class="gallery"></div>
+</section>
+<section class="section reveal video-section">
+  <p class="eyebrow center">motion memories</p><h2 class="center">Little clips, big feelings</h2>
+  <div id="videoGrid" class="video-grid"></div>
+</section>
+<section class="section reveal hidden">
+ <div class="narrow center">
+  <p class="eyebrow">hidden messages</p><h2>Tap the stars.</h2><p>Ada beberapa kalimat kecil yang aku simpan untuk kamu.</p>
+  <div class="starline"><button class="star" data-msg="Aku bangga pada kamu, bukan hanya karena yang kamu capai, tapi karena kamu tetap berusaha menjadi lebih kuat.">✦</button><button class="star" data-msg="Aku ingin jadi orang yang membuat kamu merasa aman, bukan orang yang membuat kamu meragukan dirimu sendiri.">✦</button><button class="star" data-msg="Kalau nanti dunia terasa berat, semoga kamu ingat: kamu tidak harus melewatinya sendirian.">✦</button><button class="star" data-msg="Aku mencintai cara kamu hadir, bahkan dalam hal-hal kecil yang mungkin tidak kamu sadari.">✦</button></div>
+  <div id="starMsg" class="note-card soft">Pilih satu bintang.</div>
+ </div>
+</section>
+<section class="section reveal reasons">
+ <p class="eyebrow center">things i love</p><h2 class="center">Small reasons, big meaning</h2>
+ <div class="cards">
+  <div class="flip"><div><b>I</b></div><div>love the way you make ordinary places feel warm.</div></div>
+  <div class="flip"><div><b>II</b></div><div>love your courage to keep growing, even after difficult days.</div></div>
+  <div class="flip"><div><b>III</b></div><div>love that with you, I can imagine a softer future.</div></div>
+  <div class="flip"><div><b>IV</b></div><div>love how your presence makes me want to become better.</div></div>
+ </div>
+</section>
+<section class="section reveal promise">
+ <div class="envelope-stage">
+  <div class="envelope" id="envelope" aria-label="Ketuk untuk membuka surat">
+   <div class="paper"><h3>My Promise</h3><p>Aku ingin mencintaimu dengan cara yang membuatmu percaya diri, bukan takut. Aku ingin kita terus saling mendukung, saling mengingatkan, dan saling membangun sampai kita bisa menjadi versi paling jujur dari diri kita sendiri.</p></div>
+   <div class="env-back"></div>
+   <div class="flap"></div>
+   <div class="env-left"></div>
+   <div class="env-right"></div>
+   <div class="env-front"></div>
+   <div class="wax">2</div>
+  </div>
+ </div>
+ <p class="center hint">Ketuk amplopnya, lalu surat akan keluar dari dalam amplop.</p>
+</section>
+<section class="section final reveal">
+ <p class="eyebrow">one more thing</p><h2>Thank you for making these two years feel like home.</h2>
+ <p>Happy 2nd Anniversary, Nisa. Semoga setelah ini kita tidak hanya bertahan, tetapi benar-benar tumbuh, saling percaya, dan semakin yakin bahwa kita sedang membangun sesuatu yang layak dijaga.</p>
+</section>
+</main>
+<div id="lightbox" class="lightbox"><button id="closeLb">×</button><button id="prevLb">‹</button><img id="lbImg"><video id="lbVid" controls playsinline></video><p id="lbCap"></p><button id="nextLb">›</button></div>
+<script>window.PHOTOS=[{"src": "assets/img/p01.jpg", "thumb": "assets/img/p01_thumb.jpg", "caption": "The day we looked at each other and everything felt calmer", "tag": "soft"}, {"src": "assets/img/p02.jpg", "thumb": "assets/img/p02_thumb.jpg", "caption": "Your smile has always been the easiest place to come home to", "tag": "home"}, {"src": "assets/img/p03.jpg", "thumb": "assets/img/p03_thumb.jpg", "caption": "A night that felt simple, warm, and exactly enough", "tag": "dinner"}, {"src": "assets/img/p04.jpg", "thumb": "assets/img/p04_thumb.jpg", "caption": "Our silly little world, the part nobody else needs to understand", "tag": "play"}, {"src": "assets/img/p05.jpg", "thumb": "assets/img/p05_thumb.jpg", "caption": "A room full of people, but somehow I only saw you", "tag": "celebrate"}, {"src": "assets/img/p06.jpg", "thumb": "assets/img/p06_thumb.jpg", "caption": "Not every beautiful memory has to be planned", "tag": "random"}, {"src": "assets/img/p07.jpg", "thumb": "assets/img/p07_thumb.jpg", "caption": "The kind of moment I want to keep forever", "tag": "quiet"}, {"src": "assets/img/p08.jpg", "thumb": "assets/img/p08_thumb.jpg", "caption": "Two families, one table, and a future I quietly prayed for", "tag": "family"}, {"src": "assets/img/p09.jpg", "thumb": "assets/img/p09_thumb.jpg", "caption": "A day surrounded by warmth, laughter, and people we love", "tag": "family"}, {"src": "assets/img/p10.jpg", "thumb": "assets/img/p10_thumb.jpg", "caption": "Even ordinary days became meaningful with you around", "tag": "sport"}, {"src": "assets/img/p11.jpg", "thumb": "assets/img/p11_thumb.jpg", "caption": "A small celebration, a big feeling", "tag": "gift"}, {"src": "assets/img/p12.jpg", "thumb": "assets/img/p12_thumb.jpg", "caption": "The kind of beauty that never needs to try too hard", "tag": "portrait"}, {"src": "assets/img/p13.jpg", "thumb": "assets/img/p13_thumb.jpg", "caption": "A memory inside a screen, still bright enough to stay", "tag": "photo booth"}];window.VIDEOS=[{"src": "assets/video/v23.mp4", "poster": "assets/video/v23.jpg", "caption": "Memory clip 1"}, {"src": "assets/video/v24.mp4", "poster": "assets/video/v24.jpg", "caption": "Memory clip 2"}, {"src": "assets/video/v25.mp4", "poster": "assets/video/v25.jpg", "caption": "Memory clip 3"}, {"src": "assets/video/v26.mp4", "poster": "assets/video/v26.jpg", "caption": "Memory clip 4"}, {"src": "assets/video/v27.mp4", "poster": "assets/video/v27.jpg", "caption": "Memory clip 5"}, {"src": "assets/video/v28.mp4", "poster": "assets/video/v28.jpg", "caption": "Memory clip 6"}, {"src": "assets/video/v29.mp4", "poster": "assets/video/v29.jpg", "caption": "Memory clip 7"}];</script>
+<script src="script.js"></script>
+</body></html>
